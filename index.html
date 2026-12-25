@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8dfe8" />
+    <title>Para ti, con amor</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>♥</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <main class="card">
+      <p class="eyebrow">UN PEQUEÑO RECORDATORIO</p>
+      <h1 id="title">Eres mi lugar favorito</h1>
+
+      <button class="flower" id="flower" type="button" aria-label="Abrir una nueva palabra de amor">
+        <span class="flower-head" aria-hidden="true">
+          <span class="petal petal-1"></span>
+          <span class="petal petal-2"></span>
+          <span class="petal petal-3"></span>
+          <span class="petal petal-4"></span>
+          <span class="petal petal-5"></span>
+          <span class="petal petal-6"></span>
+          <span class="petal petal-7"></span>
+          <span class="petal petal-8"></span>
+          <span class="flower-center"></span>
+        </span>
+        <span class="stem" aria-hidden="true">
+          <span class="leaf leaf-left"></span>
+          <span class="leaf leaf-right"></span>
+        </span>
+      </button>
+
+      <div class="message" aria-live="polite">
+        <span id="quote">“Contigo, hasta el silencio sabe a hogar.”</span>
+      </div>
+
+      <button class="next" id="next" type="button">
+        Otra palabra
+        <span aria-hidden="true">♡</span>
+      </button>
+    </main>
+
+    <footer>Hecho con amor <span>♥</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
